@@ -16,14 +16,16 @@
 
 > **About the live demo:** it runs on free tiers. The first request after a quiet spell can take a few seconds while Vercel wakes the functions up. Open-Meteo is sometimes slow, and the Gemini key is on Google's free quota, so "Ask AI" can answer *"Too many requests, try again in a minute"* when lots of people use it at once. If today's forecast is boring (or broken) during a demo, use [`?demo=1`](https://hoshyar-virid.vercel.app/?demo=1). It replays August 2022, though it still needs Open-Meteo to be reachable (see [limitations](#honest-limitations)).
 
-![Hoshyar hero screenshot](docs/screenshots/hero.png)
-<!-- TODO: add a screenshot of the map with a result card open -->
+<!-- SCREENSHOT: save it as docs/screenshots/hero.png, then replace this comment with:
+![Hoshyar hero screenshot](docs/screenshots/hero.png) -->
 
 ---
 
 ## Why I built this
 
-We're BS Artificial Intelligence students at the National University of Technology (NUTECH), and we built this  for **AWS × IEEE HACKDAY 2026**. To be clear about it from the start: we didn't build the flood model. It comes from [Khabardar / Sailaab](https://github.com/miawab/sailaab) by Team Puchkebataya, and we use it with their permission. We added the AI layer on top of it, rebranded the app and deployed it. The [acknowledgements](#license--acknowledgements) give the full split.
+[INSERT YOUR PERSONAL MOTIVATION HERE: for example, a memory of the 2022 floods, family or friends in Sindh or KP, or the moment you noticed how useless a district-wide English bulletin is to someone on a riverbank.]
+
+We're BS Artificial Intelligence students at the National University of Technology (NUTECH), and we built this in one day for **AWS × IEEE HACKDAY 2026**. To be clear about it from the start: we didn't build the flood model. It comes from [Khabardar / Sailaab](https://github.com/miawab/sailaab) by Team Puchkebataya, and we use it with their permission. We added the AI layer on top of it, rebranded the app and deployed it. The [acknowledgements](#license--acknowledgements) give the full split.
 
 [INSERT ANYTHING ELSE ABOUT YOUR BACKGROUND / WHAT YOU WANTED TO LEARN HERE]
 
@@ -47,8 +49,8 @@ In 2022, floods covered roughly a third of Pakistan. The warnings that existed w
 
 ### 1. The map: "Safe here?"
 
-![Map and result card](docs/screenshots/map.png)
-<!-- TODO: screenshot -->
+<!-- SCREENSHOT: save it as docs/screenshots/map.png, then replace this comment with:
+![Map and result card](docs/screenshots/map.png) -->
 
 - **Input:** a pin anywhere inside Pakistan (tap the map, use your location, or a saved "home" spot).
 - **Output:** one level, **Safe / Watch / Warning / Danger**, for the next 7 days, the date it starts, and three plain-language reasons.
@@ -61,8 +63,8 @@ In 2022, floods covered roughly a third of Pakistan. The warnings that existed w
 
 ### 2. House-level detail in two showcase districts
 
-![House-level view](docs/screenshots/houses.png)
-<!-- TODO: screenshot -->
+<!-- SCREENSHOT: save it as docs/screenshots/houses.png, then replace this comment with:
+![House-level view](docs/screenshots/houses.png) -->
 
 - **~44,000 buildings** (25,000 in Nowshera, KP; 19,000 in Dadu, Sindh) each get their own score.
 - **Exposure (0–1)** = 50% height above the river + 30% distance to it + 20% "did it flood in 2022".
@@ -71,8 +73,8 @@ In 2022, floods covered roughly a third of Pakistan. The warnings that existed w
 
 ### 3. Ask AI (Gemini): the part we added
 
-![Ask AI panel](docs/screenshots/ask-ai.png)
-<!-- TODO: screenshot -->
+<!-- SCREENSHOT: save it as docs/screenshots/ask-ai.png, then replace this comment with:
+![Ask AI panel](docs/screenshots/ask-ai.png) -->
 
 | Tab | You give it | You get back | Limits |
 |---|---|---|---|
@@ -95,8 +97,8 @@ Changing the pin or the language clears every AI answer, so an old answer can't 
 
 ### 6. 2022 flood replay
 
-![2022 replay](docs/screenshots/replay.png)
-<!-- TODO: screenshot -->
+<!-- SCREENSHOT: save it as docs/screenshots/replay.png, then replace this comment with:
+![2022 replay](docs/screenshots/replay.png) -->
 
 - `?demo=1` makes the whole app pretend today is **25 Aug 2022**, just before the Kabul River peaked at Nowshera.
 - A guided tour and a slider replay real daily river data from 1 Aug to 15 Sep 2022.
@@ -380,7 +382,3 @@ BS Artificial Intelligence, National University of Technology (NUTECH). Built fo
 ### Libraries and tools
 
 React, Vite, MapLibre GL JS (BSD-3), OpenFreeMap (ODbL), Google Fonts (OFL), edge-tts (LGPL-3.0), Meta MMS-TTS Punjabi (CC BY-NC 4.0) via Hugging Face Transformers and PyTorch, FFmpeg, and the Python geospatial stack (geopandas, shapely, rasterio, pyproj; BSD / MIT / Apache-2.0).
-
-### AI tools used to build it
-
-[FILL IN HONESTLY: e.g. "Claude was used to help write code and documentation; every change was reviewed by a human before commit." The original repo's `CLAUDE.md` shows the Khabardar team used Claude too.]
