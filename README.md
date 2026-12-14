@@ -159,7 +159,7 @@ flowchart LR
     DATA --> W
 ```
 
-**In plain English:** the Python pipeline in `data/` runs once, offline. It turns Google Open Buildings, Copernicus DEM heights, UNOSAT's 2022 flood map and OpenStreetMap rivers into static GeoJSON/JSON files that ship with the app. When you drop a pin, the browser calls `/api/risk` on Vercel. That function fetches the GloFAS river forecast and ground height from Open-Meteo, runs the fixed-rule engine and returns a level with reasons. At the same time, the browser itself asks Open-Meteo for rain, soil moisture, terrain and ensemble runs (no key needed) to build the rain and hills checks. Only when you tap **Ask AI** does the browser POST that finished result to `/api/ask`, which adds the system prompt and the server-side key and forwards it to Gemini. Gemini's reply is text, and it never feeds back into the level.
+**Explanation:** the Python pipeline in `data/` runs once, offline. It turns Google Open Buildings, Copernicus DEM heights, UNOSAT's 2022 flood map and OpenStreetMap rivers into static GeoJSON/JSON files that ship with the app. When you drop a pin, the browser calls `/api/risk` on Vercel. That function fetches the GloFAS river forecast and ground height from Open-Meteo, runs the fixed-rule engine and returns a level with reasons. At the same time, the browser itself asks Open-Meteo for rain, soil moisture, terrain and ensemble runs (no key needed) to build the rain and hills checks. Only when you tap **Ask AI** does the browser POST that finished result to `/api/ask`, which adds the system prompt and the server-side key and forwards it to Gemini. Gemini's reply is text, and it never feeds back into the level.
 
 ---
 
