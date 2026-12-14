@@ -23,9 +23,7 @@
 
 ## Why I built this
 
-[INSERT YOUR PERSONAL MOTIVATION HERE: for example, a memory of the 2022 floods, family or friends in Sindh or KP, or the moment you noticed how useless a district-wide English bulletin is to someone on a riverbank.]
-
-We're BS Artificial Intelligence students at the National University of Technology (NUTECH), and we built this in one day for **AWS × IEEE HACKDAY 2026**. To be clear about it from the start: we didn't build the flood model. It comes from [Khabardar / Sailaab](https://github.com/miawab/sailaab) by Team Puchkebataya, and we use it with their permission. We added the AI layer on top of it, rebranded the app and deployed it. The [acknowledgements](#license--acknowledgements) give the full split.
+We're BS Artificial Intelligence students at the National University of Technology (NUTECH), and we built this  for **AWS × IEEE HACKDAY 2026**. To be clear about it from the start: we didn't build the flood model. It comes from [Khabardar / Sailaab](https://github.com/miawab/sailaab) by Team Puchkebataya, and we use it with their permission. We added the AI layer on top of it, rebranded the app and deployed it. The [acknowledgements](#license--acknowledgements) give the full split.
 
 [INSERT ANYTHING ELSE ABOUT YOUR BACKGROUND / WHAT YOU WANTED TO LEARN HERE]
 
